@@ -1,0 +1,29 @@
+{
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "pandas": "2.2.2",
+ "scipy": "1.13.1",
+ "script": "p2_s6_03_rq1_rq2.py",
+ "version_tag": "P2_S6_03_V1",
+ "script_sha256": "0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e",
+ "args": {
+  "mode": "fake_identity",
+  "country": "IDN",
+  "tag": "",
+  "repeat": 1,
+  "cut_shift_le": 0.0
+ },
+ "le_seed": 20261213,
+ "le_draws": 200,
+ "link_error": {
+  "READ": 1.094,
+  "MATH": 1.22
+ },
+ "lab_draws": 50,
+ "em_tol": 1e-08,
+ "em_maxit": 1000,
+ "trunc_q": 0.99,
+ "dc_ridge": 1e-06,
+ "start_utc": "2026-12-13 16:27:38",
+ "end_utc": "2026-12-13 17:07:33"
+}

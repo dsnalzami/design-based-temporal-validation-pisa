@@ -1,0 +1,25 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'D', 'domain': 'MATH'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:36 D MATH PV1 done (2 s)
+07:47:38 D MATH PV2 done (2 s)
+07:47:41 D MATH PV3 done (3 s)
+07:47:44 D MATH PV4 done (3 s)
+07:47:46 D MATH PV5 done (2 s)
+07:47:49 D MATH PV6 done (3 s)
+07:47:52 D MATH PV7 done (3 s)
+07:47:54 D MATH PV8 done (3 s)
+07:47:57 D MATH PV9 done (3 s)
+07:48:00 D MATH PV10 done (3 s)
+07:48:00 D MATH check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+07:48:38 D MATH LE draw 50
+07:49:17 D MATH LE draw 100
+07:49:55 D MATH LE draw 150
+07:50:34 D MATH LE draw 200
+07:50:34 RESULT D_MATH:
+domain                  quantity      est      se        df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le
+  MATH dqwk_registered_mean_fold -0.02602 0.02880 100.74619 -0.07383  0.02179 -0.08315  0.03112     0.0
+  MATH             dqwk_ensemble -0.01045 0.03001  88.41214 -0.06034  0.03944 -0.07009  0.04919     0.0
+  MATH          dqwk_random_fold -0.02980 0.02976  95.28932 -0.07923  0.01963 -0.08888  0.02927     0.0
+  MATH      dqwk_prev_reweighted -0.01537 0.02813  94.37103 -0.06211  0.03136 -0.07123  0.04048     0.0
+  MATH          d_cindex_ordinal -0.01741 0.01321 115.39449 -0.03932  0.00449 -0.04358  0.00875     0.0

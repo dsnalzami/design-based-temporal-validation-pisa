@@ -1,0 +1,13 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'B', 'domain': 'MATH'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:42 RESULT B_MATH:
+domain                               quantity      est      se       df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le  var_draws  M_used
+  MATH                  e_b0_unweighted_recal -0.04633 0.01325 54.87855 -0.06851 -0.02416 -0.07290 -0.01977 0.00002        0.0      10
+  MATH                         e_b_registered -0.05677 0.01667 54.92072 -0.08466 -0.02889 -0.09018 -0.02337 0.00002        0.0      10
+  MATH                                 red_b0 -0.01758 0.00993 70.55534 -0.03414 -0.00103 -0.03739  0.00222 0.00000        0.0      10
+  MATH component_recalibration_e_b0_minus_e_a -0.01758 0.00993 70.55534 -0.03414 -0.00103 -0.03739  0.00222 0.00000        0.0      10
+  MATH     component_weighting_e_b_minus_e_b0 -0.01044 0.01142 48.26379 -0.02959  0.00871 -0.03339  0.01251 0.00000        0.0      10
+  MATH                oof_overprediction_2022  0.01581 0.00856 73.16937  0.00154  0.03008 -0.00126  0.03288 0.00000        0.0      10
+  MATH             recal_intercept_unweighted -0.11589 0.11398 53.97597 -0.30665  0.07487 -0.34442  0.11264 0.00000        0.0      10
+  MATH                 recal_slope_unweighted  0.98275 0.05686 45.91351  0.88729  1.07821  0.86828  1.09722 0.00000        0.0      10

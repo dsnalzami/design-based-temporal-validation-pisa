@@ -1,0 +1,29 @@
+16:35:43 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 'p2_s6_03_rq1_rq2.py', 'version_tag': 'P2_S6_03_V1', 'script_sha256': '0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e', 'args': {'mode': 'shift_test', 'country': 'IDN', 'tag': '', 'repeat': 1, 'cut_shift_le': 0.0}, 'le_seed': 20261213, 'le_draws': 200, 'link_error': {'READ': 1.094, 'MATH': 1.22}, 'lab_draws': 50, 'em_tol': 1e-08, 'em_maxit': 1000, 'trunc_q': 0.99, 'dc_ridge': 1e-06, 'start_utc': '2026-12-13 16:35:43'}
+16:35:44 IDN r1 variant '': 205 prediction files verified against the registered manifest
+16:35:44 shift test: source schools 205 (students 6675), target schools 205 (students 6764)
+16:39:34 READ shift test done (230 s)
+16:41:56 MATH shift test done (372 s)
+16:41:56 shift test summary (errors in pp; a unadjusted, b covariate, c EM prior (OOF mean), c_alt EM prior (observed), d labelled 30%):
+domain                family  param  realised_shift_pp  mean_err_pp_a  mean_err_pp_b  mean_err_pp_c  mean_err_pp_c_alt  mean_err_pp_d  mean_abs_err_pp_d
+  MATH   covariate_shift_ses  -0.50               3.29           1.51           0.28          13.43              14.62          -1.07               1.38
+  MATH   covariate_shift_ses   0.50              -5.37           3.87           2.37          -8.03              -1.91          -1.57               2.96
+  MATH           label_shift  -0.10             -10.00          10.40           9.04           9.34              14.85          -1.49               2.10
+  MATH           label_shift  -0.05              -5.00           6.40           5.08           8.23              13.18          -1.36               1.90
+  MATH           label_shift   0.05               5.00          -1.60          -2.84           5.62               9.42          -0.99               1.34
+  MATH           label_shift   0.10              10.00          -5.60          -6.80           4.18               7.02          -0.72               0.96
+  MATH school_resample_prior  -0.10              -9.69           7.85           6.29           0.42               6.69          -0.35               2.32
+  MATH school_resample_prior  -0.05              -4.31           4.74           3.65           3.81               9.34           0.19               2.37
+  MATH school_resample_prior   0.00               0.40           1.98           0.71           6.30              10.72          -0.02               2.04
+  MATH school_resample_prior   0.05               4.80          -0.10          -1.19           9.16              11.49           0.13               1.81
+  MATH school_resample_prior   0.10               9.85          -2.95          -3.81           7.43               7.97          -0.01               1.38
+  READ   covariate_shift_ses  -0.50               3.62           1.57           1.35          18.10              18.27          -0.95               2.07
+  READ   covariate_shift_ses   0.50              -5.94           3.71           3.68          -0.16              -2.35          -1.35               4.21
+  READ           label_shift  -0.10             -10.00          10.08          10.02          14.70              12.93          -1.13               2.77
+  READ           label_shift  -0.05              -5.00           6.20           6.15          13.28              11.64          -1.06               2.59
+  READ           label_shift   0.05               5.00          -1.57          -1.59          10.12               8.95          -0.84               2.07
+  READ           label_shift   0.10              10.00          -5.45          -5.46           8.41               7.57          -0.69               1.70
+  READ school_resample_prior  -0.10             -10.59           7.52           7.41           4.81               2.96          -0.07               2.61
+  READ school_resample_prior  -0.05              -5.31           4.94           4.99           8.31               6.71           0.05               2.56
+  READ school_resample_prior   0.00               0.42           1.94           1.99          11.39              10.36           0.03               2.36
+  READ school_resample_prior   0.05               4.83           0.07           0.08          14.33              13.88          -0.30               2.11
+  READ school_resample_prior   0.10               9.94          -2.48          -2.37          13.96              13.89          -0.06               1.75

@@ -1,0 +1,9 @@
+13:52:39 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'script': 'p2_s6_01_features_folds.py', 'version_tag': 'P2_S6_01_V1', 'seeds_outer': {'1': 1, '2': 2, '3': 3, '4': 4, '5': 5}, 'seeds_inner': '1000 * r + f', 'primary_repeat': 1}
+13:52:40 IDN: 2022 students 13439 schools 410 | 2025 students 14168 schools 419
+13:52:40 IDN SES: PC1 share 0.247 loadings [0.02, 0.75] eigvec all positive True; missing 2022 6.86% 2025 1.16%; corr ESCS 2022 0.675 2025 0.706; 2025 mean 0.149 sd 1.076 on 2022 scale
+13:52:40 IDN features kept 36 of 36; dropped by 20% rule: []
+13:52:40 IDN READ: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 74.54%
+13:52:40 IDN MATH: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 81.65%
+13:52:40 IDN fold redraws: none
+13:52:40 IDN min class n in any training fold 651, any test fold 119; schools per fold r1 [82, 82, 82, 82, 82]
+13:52:40 IDN design matrix columns r1: [60, 67, 60, 57, 60]

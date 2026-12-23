@@ -1,0 +1,14 @@
+{
+ "script": "p2_s6_01b_ses_variants.py",
+ "version_tag": "P2_S6_01B_V1",
+ "script_sha256": "ad26c01989ae5fe1f91a88602b13ad1a8848a1ca7029156d008141aee8a2ad58",
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "pandas": "2.2.2",
+ "hashes": {
+  "sesHisced/p2_features22_IDN.parquet": "9efd2090c2907afe251b0a0d047558c894cc3a110cb7947106837c91fa932321",
+  "sesHisced/p2_features25_IDN.parquet": "69085f665e404cc0d6a9ae23793b1770b1895094dc3983c886e7dc37b77574d7",
+  "escs/p2_features22_IDN.parquet": "8d3e8b466732eac8e9ca412f37eb0fadcab172bef66023adb993df29b70c7568",
+  "escs/p2_features25_IDN.parquet": "f91f127db2c5ab2120b51c5da43d55149c365b8cba7eada404a8806017543a48"
+ }
+}

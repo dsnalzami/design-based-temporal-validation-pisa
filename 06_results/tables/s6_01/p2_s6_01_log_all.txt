@@ -1,0 +1,41 @@
+13:53:00 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'script': 'p2_s6_01_features_folds.py', 'version_tag': 'P2_S6_01_V1', 'seeds_outer': {'1': 1, '2': 2, '3': 3, '4': 4, '5': 5}, 'seeds_inner': '1000 * r + f', 'primary_repeat': 1}
+13:53:00 IDN: 2022 students 13439 schools 410 | 2025 students 14168 schools 419
+13:53:01 IDN SES: PC1 share 0.247 loadings [0.02, 0.75] eigvec all positive True; missing 2022 6.86% 2025 1.16%; corr ESCS 2022 0.675 2025 0.706; 2025 mean 0.149 sd 1.076 on 2022 scale
+13:53:01 IDN features kept 36 of 36; dropped by 20% rule: []
+13:53:01 IDN READ: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 74.54%
+13:53:01 IDN MATH: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 81.65%
+13:53:01 IDN fold redraws: none
+13:53:01 IDN min class n in any training fold 651, any test fold 119; schools per fold r1 [82, 82, 82, 82, 82]
+13:53:01 IDN design matrix columns r1: [60, 67, 60, 57, 60]
+13:53:02 MYS: 2022 students 7069 schools 199 | 2025 students 7624 schools 157
+13:53:02 MYS SES: PC1 share 0.248 loadings [0.07, 0.75] eigvec all positive True; missing 2022 4.51% 2025 0.42%; corr ESCS 2022 0.699 2025 0.725; 2025 mean 0.082 sd 1.017 on 2022 scale
+13:53:02 MYS features kept 34 of 35; dropped by 20% rule: ['STAFFSHORT']
+13:53:02 MYS READ: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 58.13%
+13:53:02 MYS MATH: derived scheme [[0, 1], [2], [3], [4], [5], [6, 7, 8]] (equals S5: False); weighted risk share 2022 58.98%
+13:53:03 MYS fold redraws: none
+13:53:03 MYS min class n in any training fold 226, any test fold 35; schools per fold r1 [40, 40, 40, 40, 39]
+13:53:03 MYS design matrix columns r1: [53, 52, 53, 52, 52]
+13:53:04 THA: 2022 students 8495 schools 279 | 2025 students 8547 schools 273
+13:53:04 THA SES: PC1 share 0.304 loadings [0.06, 0.75] eigvec all positive True; missing 2022 4.65% 2025 1.04%; corr ESCS 2022 0.701 2025 0.743; 2025 mean 0.121 sd 1.008 on 2022 scale
+13:53:04 THA features kept 35 of 35; dropped by 20% rule: []
+13:53:04 THA READ: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 65.43%
+13:53:04 THA MATH: derived scheme [[0, 1], [2], [3], [4], [5], [6, 7, 8]] (equals S5: False); weighted risk share 2022 68.28%
+13:53:04 THA fold redraws: none
+13:53:04 THA min class n in any training fold 311, any test fold 57; schools per fold r1 [56, 56, 56, 56, 55]
+13:53:04 THA design matrix columns r1: [55, 56, 53, 54, 56]
+13:53:05 PHL: 2022 students 7193 schools 188 | 2025 students 8072 schools 208
+13:53:05 PHL SES: PC1 share 0.274 loadings [0.08, 0.65] eigvec all positive True; missing 2022 10.23% 2025 0.56%; corr ESCS 2022 0.699 2025 0.723; 2025 mean -0.097 sd 0.965 on 2022 scale
+13:53:05 PHL features kept 34 of 35; dropped by 20% rule: ['TDTEST']
+13:53:05 PHL READ: derived scheme [[0, 1], [2], [3], [4], [5, 6, 7, 8]] (equals S5: True); weighted risk share 2022 76.33%
+13:53:05 PHL MATH: derived scheme [[0, 1], [2], [3], [4, 5, 6, 7, 8]] (equals S5: False); weighted risk share 2022 84.04%
+13:53:05 PHL fold redraws: none
+13:53:05 PHL min class n in any training fold 164, any test fold 20; schools per fold r1 [38, 38, 38, 37, 37]
+13:53:06 PHL design matrix columns r1: [54, 54, 54, 54, 53]
+13:53:06 BRN: 2022 students 5576 schools 54 | 2025 students 5730 schools 55
+13:53:06 BRN SES: PC1 share 0.257 loadings [0.08, 0.72] eigvec all positive True; missing 2022 2.12% 2025 2.04%; corr ESCS 2022 0.725 2025 0.708; 2025 mean 0.238 sd 1.038 on 2022 scale
+13:53:06 BRN features kept 35 of 35; dropped by 20% rule: []
+13:53:06 BRN READ: derived scheme [[0, 1, 2], [3], [4], [5], [6, 7, 8]] (equals S5: False); weighted risk share 2022 42.16%
+13:53:06 BRN MATH: derived scheme [[0, 1, 2], [3], [4], [5], [6, 7, 8]] (equals S5: False); weighted risk share 2022 41.90%
+13:53:06 BRN fold redraws: none
+13:53:06 BRN min class n in any training fold 108, any test fold 12; schools per fold r1 [11, 11, 11, 11, 10]
+13:53:07 BRN design matrix columns r1: [53, 49, 53, 51, 53]

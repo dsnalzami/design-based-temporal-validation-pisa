@@ -1,0 +1,89 @@
+14:10:42 p2_s6_05 VERSION_TAG P2_S6_05_V3
+14:10:43 versions files read: 94; environment now: {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'lightgbm': '4.7.0', 'platform': 'Linux-5.15.0-170-generic-x86_64-with-glibc2.35', 'cpu_count': 56, 'pyreadstat': '1.3.8', 'sklearn': '1.5.0', 'matplotlib': '3.8.4', 'seaborn': '0.13.2', 'pyarrow': '16.1.0'}
+14:10:43 versions by part:
+key                    lightgbm   numpy pandas pyreadstat  python   scipy                        script                                                     script_sha256   version_tag
+part                                                                                                                                                                                   
+p2_s6_01                    NaN  1.26.4  2.2.2        NaN  3.11.9     NaN    p2_s6_01_features_folds.py                                                               NaN   P2_S6_01_V1
+p2_s6_01_ses                NaN  1.26.4  2.2.2        NaN  3.11.9     NaN     p2_s6_01b_ses_variants.py  ad26c01989ae5fe1f91a88602b13ad1a8848a1ca7029156d008141aee8a2ad58  P2_S6_01B_V1
+p2_s6_02                  4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1       p2_s6_02_m1_crossfit.py                                                               NaN   P2_S6_02_V1
+p2_s6_02_escs             4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1  p2_s6_02b_m1_crossfit_ses.py                                                               NaN  P2_S6_02B_V1
+p2_s6_02_noG              4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1       p2_s6_02_m1_crossfit.py                                                               NaN   P2_S6_02_V1
+p2_s6_02_noGSch           4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1       p2_s6_02_m1_crossfit.py                                                               NaN   P2_S6_02_V1
+p2_s6_02_noSch            4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1       p2_s6_02_m1_crossfit.py                                                               NaN   P2_S6_02_V1
+p2_s6_02_sesHisced        4.7.0  1.26.4  2.2.2        NaN  3.11.9  1.13.1  p2_s6_02b_m1_crossfit_ses.py                                                               NaN  P2_S6_02B_V1
+p2_s6_03_fake_identity      NaN  1.26.4  2.2.2        NaN  3.11.9  1.13.1           p2_s6_03_rq1_rq2.py  0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e   P2_S6_03_V1
+p2_s6_03_fake_insample      NaN  1.26.4  2.2.2        NaN  3.11.9  1.13.1           p2_s6_03_rq1_rq2.py  7bc6ce7e82feace41fa5ab1b1ae7e8e80e84baaeaa8b6e37b10daba5bd07e15e   P2_S6_03_V2
+p2_s6_03_real               NaN  1.26.4  2.2.2        NaN  3.11.9  1.13.1           p2_s6_03_rq1_rq2.py  02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e   P2_S6_03_V3
+p2_s6_03_shift_test         NaN  1.26.4  2.2.2        NaN  3.11.9  1.13.1           p2_s6_03_rq1_rq2.py  0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e   P2_S6_03_V1
+p2_s6_04_pv25               NaN     NaN  2.2.2      1.3.8  3.11.9     NaN      p2_s6_04_extract_pv25.py  22dadaa6da29d5b9e17e7f1fc8355a658e504a80a2171e75ee7590cf6e5b5723   P2_S6_04_V1
+14:10:43 training jobs 140 rows from 70 timing files
+14:10:43 training summary:
+country   variant  repeat  folds  n_features_design_mean  n_train_mean  n_2025  tune_sec_per_fold_domain_mean  tune_sec_per_fold_domain_max  fit_sec_per_pv_mean  pred25_sec_per_pv_mean  logged_job_sec_sum  thread_hours  tuning_share_of_logged
+    BRN      main       1      5                    51.8        4460.8    5730                        274.353                       319.080                2.264                   0.052            2975.168         6.611                   0.922
+    IDN      escs       1      5                    60.4       10751.2   14168                        347.593                       432.123                2.487                   0.092            3733.886         8.298                   0.931
+    IDN      main       1      5                    60.8       10751.2   14168                        350.280                       367.500                3.475                   0.113            3861.543         8.581                   0.907
+    IDN      main       2      5                    63.2       10751.2   14168                        427.673                       477.911                2.991                   0.119            4587.763        10.195                   0.932
+    IDN      main       3      5                    60.6       10751.2   14168                        439.065                       483.118                3.018                   0.111            4703.570        10.452                   0.933
+    IDN      main       4      5                    61.2       10751.2   14168                        449.192                       485.724                2.988                   0.122            4802.976        10.673                   0.935
+    IDN      main       5      5                    63.6       10751.2   14168                        377.226                       488.962                2.311                   0.092            4012.540         8.917                   0.940
+    IDN       noG       1      5                    59.8       10751.2   14168                        414.310                       451.841                3.685                   0.119            4523.530        10.052                   0.916
+    IDN    noGSch       1      5                    44.8       10751.2   14168                        420.662                       448.418                3.329                   0.137            4553.132        10.118                   0.924
+    IDN     noSch       1      5                    45.8       10751.2   14168                        412.225                       453.038                3.802                   0.156            4518.061        10.040                   0.912
+    IDN sesHisced       1      5                    60.8       10751.2   14168                        428.596                       493.397                3.407                   0.121            4638.800        10.308                   0.924
+    MYS      main       1      5                    52.4        5655.2    7624                        294.194                       310.661                2.532                   0.061            3201.277         7.114                   0.919
+    PHL      main       1      5                    53.8        5754.4    8072                        332.609                       367.563                2.879                   0.084            3622.461         8.050                   0.918
+    THA      main       1      5                    54.8        6796.0    8547                        305.797                       327.828                2.358                   0.066            3300.367         7.334                   0.927
+14:10:43 analysis runtime (p2_s6_03 real):
+                   run                                  label start_utc_2026_12_16  read_sec  math_sec  total_sec  blas_threads  concurrent_processes_max  total_hours  thread_hours_upper
+           IDN_main_r1              IDN primary (split r = 1)             08:04:53    3218.0    3119.0     6337.0             8                         6        1.760              14.082
+            IDN_noG_r1                     IDN without gender             08:04:53    3028.0    3388.0     6416.0             8                         6        1.782              14.258
+          IDN_noSch_r1            IDN without school features             08:04:53    2977.0    3136.0     6113.0             8                         6        1.698              13.584
+         IDN_noGSch_r1 IDN without gender and school features             08:04:53    3019.0    3061.0     6080.0             8                         6        1.689              13.511
+IDN_main_r1_cut+1.96LE             IDN 2025 cut-offs +1.96 LE             09:46:29    3128.0    3150.0     6278.0             8                         6        1.744              13.951
+IDN_main_r1_cut-1.96LE             IDN 2025 cut-offs -1.96 LE             09:47:03    3235.0    3325.0     6560.0             8                         6        1.822              14.578
+           IDN_main_r2                        IDN split r = 2             09:50:47    3499.0    3401.0     6900.0             8                         6        1.917              15.333
+           IDN_main_r3                        IDN split r = 3             09:52:07    3279.0    3252.0     6531.0             8                         6        1.814              14.513
+           IDN_main_r4                        IDN split r = 4             09:54:14    3553.0    3379.0     6932.0             8                         6        1.926              15.404
+           IDN_main_r5                        IDN split r = 5             10:07:22    3567.0    3108.0     6675.0             8                         6        1.854              14.833
+      IDN_sesHisced_r1             IDN SES composite + HISCED             11:31:09    2355.0    2017.0     4372.0             8                         6        1.214               9.716
+           IDN_escs_r1                     IDN published ESCS             11:36:26    2237.0    2064.0     4301.0             8                         6        1.195               9.558
+           MYS_main_r1                      MYS (replication)             08:04:53    1516.0    1574.0     3090.0             8                         6        0.858               6.867
+           THA_main_r1                      THA (replication)             08:04:53    2282.0    2271.0     4553.0             8                         6        1.265              10.118
+           PHL_main_r1                      PHL (replication)             08:56:41    1626.0    1823.0     3449.0             8                         6        0.958               7.664
+           BRN_main_r1                      BRN (replication)             09:21:03    1435.0    1340.0     2775.0             8                         6        0.771               6.167
+14:10:43 driver wall times:
+                                                        driver                         source                                                                 method           first_utc                      last_utc  wall_hours
+A: models r = 1 (main, noG, noSch, noGSch, MYS, THA, PHL, BRN)     logs_p2_s6_02/A_driver.log first time stamp of the A_* job logs to last job-log write (file time) 2026-12-13 14:09:24 2026-12-13 15:31:25.930775881    1.367203
+                                  S: models IDN split r = 2..5     logs_p2_s6_02/S_status.txt                  START line to last dated line (waiting time excluded) 2026-12-13 21:10:33 2026-12-13 22:09:24.000000000    0.980833
+                                    E: models IDN SES variants     logs_p2_s6_02/E_status.txt                  START line to last dated line (waiting time excluded) 2026-12-13 22:10:19 2026-12-13 22:39:32.000000000    0.486944
+    R: unblinding + 16 analysis runs (p2_s6_04, p2_s6_03 real) out/p2_s6_03/real/R_status.txt                  START line to last dated line (waiting time excluded) 2026-12-16 08:04:08 2026-12-16 12:48:10.000000000    4.733889
+14:10:48 inference READ: 0.704 s for 14168 students; max |P - saved P25| 2.98e-08
+14:10:52 inference MATH: 0.732 s for 14168 students; max |P - saved P25| 2.98e-08
+14:10:52 inference timing (single thread):
+                                                     model domain country  repeat  fold  pv  n_2025  n_columns_design  n_trees  seconds_median_5  ms_per_1000_students  threads  prep_sec_once  max_abs_diff_vs_saved_P25  ensemble_seconds_all_folds_pvs
+M1 (4 cumulative binary LightGBM boosters + rearrangement)   READ     IDN       1     0   1   14168                60     1009            0.7038               49.6737        1         0.0123                        0.0                         35.1889
+M1 (4 cumulative binary LightGBM boosters + rearrangement)   MATH     IDN       1     0   1   14168                60      753            0.7315               51.6318        1         0.0123                        0.0                         36.5760
+14:10:52 complexity:
+country   variant domain  fits num_leaves_values  trees_per_pv_mean  trees_per_pv_min  trees_per_pv_max  leaves_per_pv_mean
+    BRN      main   MATH     5              7 15             1048.4               707              1204              8470.0
+    BRN      main   READ     5                 7             1218.2              1032              1354              8527.4
+    IDN      escs   MATH     5              7 15              957.6               689              1370              9157.6
+    IDN      escs   READ     5              7 15              942.4               693              1176              8988.8
+    IDN      main   MATH    25              7 15             1051.1               629              1616              8546.0
+    IDN      main   READ    25              7 15              946.3               466              1351              8326.0
+    IDN       noG   MATH     5              7 15             1013.4               724              1148              8252.2
+    IDN       noG   READ     5              7 31              926.0               484              1118              8805.2
+    IDN    noGSch   MATH     5                 7             1390.8              1207              1512              9735.6
+    IDN    noGSch   READ     5              7 15             1059.6               772              1413             10142.0
+    IDN     noSch   MATH     5                 7             1474.6              1370              1640             10322.2
+    IDN     noSch   READ     5              7 15             1253.0               659              1580              9825.4
+    IDN sesHisced   MATH     5              7 15              958.8               675              1192              9063.6
+    IDN sesHisced   READ     5              7 15              877.6               654              1076              8328.8
+    MYS      main   MATH     5              7 15              886.8               624              1168              7206.0
+    MYS      main   READ     5              7 15              793.6               648               951              7651.2
+    PHL      main   MATH     5                 7             1104.2              1012              1162              7729.4
+    PHL      main   READ     5              7 15             1191.0               845              1366              9689.0
+    THA      main   MATH     5              7 15              799.4               486              1011              7271.0
+    THA      main   READ     5              7 15              935.2               665              1103              7610.4
+14:10:52 plot style: seaborn 0.13.2
+14:10:55 3 figures written to /home/jovyan/0_azm/PISA/code/out/p2_s6_05/figures

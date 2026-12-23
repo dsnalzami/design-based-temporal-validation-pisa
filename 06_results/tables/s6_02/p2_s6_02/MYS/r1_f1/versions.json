@@ -1,0 +1,89 @@
+{
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "pandas": "2.2.2",
+ "scipy": "1.13.1",
+ "lightgbm": "4.7.0",
+ "script": "p2_s6_02_m1_crossfit.py",
+ "version_tag": "P2_S6_02_V1",
+ "country": "MYS",
+ "variant": "",
+ "dropped_features": [],
+ "seed_lightgbm": 1,
+ "threads": 8,
+ "grid": [
+  {
+   "num_leaves": 7,
+   "min_child_samples": 20,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 7,
+   "min_child_samples": 20,
+   "feature_fraction": 0.9
+  },
+  {
+   "num_leaves": 7,
+   "min_child_samples": 100,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 7,
+   "min_child_samples": 100,
+   "feature_fraction": 0.9
+  },
+  {
+   "num_leaves": 15,
+   "min_child_samples": 20,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 15,
+   "min_child_samples": 20,
+   "feature_fraction": 0.9
+  },
+  {
+   "num_leaves": 15,
+   "min_child_samples": 100,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 15,
+   "min_child_samples": 100,
+   "feature_fraction": 0.9
+  },
+  {
+   "num_leaves": 31,
+   "min_child_samples": 20,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 31,
+   "min_child_samples": 20,
+   "feature_fraction": 0.9
+  },
+  {
+   "num_leaves": 31,
+   "min_child_samples": 100,
+   "feature_fraction": 0.5
+  },
+  {
+   "num_leaves": 31,
+   "min_child_samples": 100,
+   "feature_fraction": 0.9
+  }
+ ],
+ "base_params": {
+  "objective": "binary",
+  "learning_rate": 0.05,
+  "lambda_l2": 1.0,
+  "bagging_fraction": 0.8,
+  "bagging_freq": 1,
+  "max_bin": 255,
+  "deterministic": true,
+  "force_row_wise": true,
+  "verbose": -1
+ },
+ "max_rounds": 3000,
+ "patience": 100
+}

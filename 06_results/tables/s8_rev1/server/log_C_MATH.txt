@@ -1,0 +1,36 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'C', 'domain': 'MATH'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:51:04 C MATH PV1 done (210 s); BCTS T full 1.212
+07:54:44 C MATH PV2 done (220 s); BCTS T full 1.238
+07:57:51 C MATH PV3 done (188 s); BCTS T full 1.240
+08:00:44 C MATH PV4 done (173 s); BCTS T full 1.268
+08:03:49 C MATH PV5 done (185 s); BCTS T full 1.222
+08:07:04 C MATH PV6 done (194 s); BCTS T full 1.266
+08:10:05 C MATH PV7 done (181 s); BCTS T full 1.286
+08:12:57 C MATH PV8 done (172 s); BCTS T full 1.256
+08:15:55 C MATH PV9 done (178 s); BCTS T full 1.258
+08:18:34 C MATH PV10 done (160 s); BCTS T full 1.271
+08:18:34 C MATH check: max |recomputed e_c - registered e_c| = 1.33e-15
+08:18:35 RESULT C_MATH:
+domain                    quantity      est         se       df     ci90_lo    ci90_hi     ci95_lo    ci95_hi  var_le  var_draws  M_used
+  MATH         e_c5_registered_all -0.10084    0.07864 13.19518    -0.23994    0.03827    -0.27047    0.06879 0.00002        0.0      10
+  MATH       red_c5_registered_all -0.07417    0.07341 15.91680    -0.20237    0.05403    -0.22985    0.08151 0.00000        0.0      10
+  MATH      e_c5_drop_nonconverged -0.10830    0.08428 15.72038    -0.25560    0.03899    -0.28722    0.07061 0.00002        0.0      10
+  MATH    red_c5_drop_nonconverged -0.08058    0.08130 17.65407    -0.22171    0.06055    -0.25163    0.09047 0.00000        0.0      10
+  MATH                      e_cbin -0.16748    0.05088 45.60450    -0.25291   -0.08205    -0.26993   -0.06504 0.00002        0.0      10
+  MATH                    red_cbin -0.13873    0.05024 55.45757    -0.22278   -0.05469    -0.23940   -0.03807 0.00000        0.0      10
+  MATH    e_cbin_drop_nonconverged -0.16748    0.05088 45.60450    -0.25291   -0.08205    -0.26993   -0.06504 0.00002        0.0      10
+  MATH  red_cbin_drop_nonconverged -0.13873    0.05024 55.45757    -0.22278   -0.05469    -0.23940   -0.03807 0.00000        0.0      10
+  MATH                     e_cbcts -0.15606    0.10065 13.03017    -0.33428    0.02215    -0.37346    0.06133 0.00002        0.0      10
+  MATH                   red_cbcts -0.12731    0.09877 13.80683    -0.30145    0.04682    -0.33943    0.08480 0.00000        0.0      10
+  MATH   e_cbcts_drop_nonconverged -0.16983    0.11926 27.18645    -0.37292    0.03327    -0.41446    0.07481 0.00002        0.0      10
+  MATH red_cbcts_drop_nonconverged -0.14108    0.11799 28.54052    -0.34167    0.05951    -0.38257    0.10041 0.00000        0.0      10
+  MATH                     e_bbse5 -0.61653 1459.02449 78.07019 -2429.31840 2428.08534 -2905.27002 2904.03696 0.00002        0.0      10
+  MATH                   red_bbse5 -3.32927 1456.51052 78.07067 -2427.84619 2421.18766 -2902.97762 2896.31908 0.00002        0.0      10
+  MATH                e_bbse5_clip -0.12025    0.18207 44.34682    -0.42612    0.18561    -0.48711    0.24660 0.00002        0.0      10
+  MATH              red_bbse5_clip -0.09151    0.15910 34.43931    -0.36044    0.17743    -0.41469    0.23168 0.00000        0.0      10
+  MATH                     e_bbse2 -0.13126    0.06848 45.26613    -0.24626   -0.01627    -0.26917    0.00664 0.00002        0.0      10
+  MATH                   red_bbse2 -0.10252    0.06749 53.25052    -0.21549    0.01046    -0.23786    0.03283 0.00000        0.0      10
+  MATH                e_bbse2_clip -0.13126    0.06848 45.26613    -0.24626   -0.01627    -0.26917    0.00664 0.00002        0.0      10
+  MATH              red_bbse2_clip -0.10252    0.06749 53.25052    -0.21549    0.01046    -0.23786    0.03283 0.00000        0.0      10

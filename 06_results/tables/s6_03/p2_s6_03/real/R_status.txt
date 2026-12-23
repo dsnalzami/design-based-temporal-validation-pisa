@@ -1,0 +1,22 @@
+2026-12-16_08:04:08 START osf_id=z8yxv reported=2026-12-16 15:03 WIB (status Embargo, OSF My Registrations screenshot)
+02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e  p2_s6_03_rq1_rq2.py
+22dadaa6da29d5b9e17e7f1fc8355a658e504a80a2171e75ee7590cf6e5b5723  p2_s6_04_extract_pv25.py
+2026-12-16_08:04:52 unblinding exit 0
+2026-12-16_08:04:52 training drivers done; analysis starts
+2026-12-16_08:56:39 exit 0 MYS main r1 cut0
+2026-12-16_09:21:01 exit 0 THA main r1 cut0
+2026-12-16_09:46:28 exit 0 IDN noGSch r1 cut0
+2026-12-16_09:47:02 exit 0 IDN noSch r1 cut0
+2026-12-16_09:50:46 exit 0 IDN main r1 cut0
+2026-12-16_09:52:06 exit 0 IDN noG r1 cut0
+2026-12-16_09:54:13 exit 0 PHL main r1 cut0
+2026-12-16_10:07:21 exit 0 BRN main r1 cut0
+2026-12-16_11:31:08 exit 0 IDN main r1 cut1.96
+2026-12-16_11:36:24 exit 0 IDN main r1 cut-1.96
+2026-12-16_11:41:02 exit 0 IDN main r3 cut0
+2026-12-16_11:45:50 exit 0 IDN main r2 cut0
+2026-12-16_11:49:50 exit 0 IDN main r4 cut0
+2026-12-16_11:58:40 exit 0 IDN main r5 cut0
+2026-12-16_12:44:04 exit 0 IDN sesHisced r1 cut0
+2026-12-16_12:48:10 exit 0 IDN escs r1 cut0
+2026-12-16_12:48:10 ALLDONE

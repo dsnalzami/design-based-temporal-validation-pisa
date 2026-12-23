@@ -1,0 +1,3 @@
+model,domain,country,repeat,fold,pv,n_2025,n_columns_design,n_trees,seconds_median_5,ms_per_1000_students,threads,prep_sec_once,max_abs_diff_vs_saved_P25,ensemble_seconds_all_folds_pvs
+M1 (4 cumulative binary LightGBM boosters + rearrangement),READ,IDN,1,0,1,14168,60,1009,0.7037774883210659,49.67373576517969,1,0.012303512543439865,2.9797537326459178e-08,35.188874416053295
+M1 (4 cumulative binary LightGBM boosters + rearrangement),MATH,IDN,1,0,1,14168,60,753,0.7315195091068745,51.63181176643665,1,0.012303512543439865,2.9801422996023064e-08,36.57597545534372

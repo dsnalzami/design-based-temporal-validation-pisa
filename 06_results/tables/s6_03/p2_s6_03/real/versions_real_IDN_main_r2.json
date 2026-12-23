@@ -1,0 +1,30 @@
+{
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "pandas": "2.2.2",
+ "scipy": "1.13.1",
+ "script": "p2_s6_03_rq1_rq2.py",
+ "version_tag": "P2_S6_03_V3",
+ "script_sha256": "02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e",
+ "args": {
+  "mode": "real",
+  "country": "IDN",
+  "tag": "",
+  "repeat": 2,
+  "cut_shift_le": 0.0,
+  "in01": "/home/jovyan/0_azm/PISA/code/out/p2_s6_01"
+ },
+ "le_seed": 20261213,
+ "le_draws": 200,
+ "link_error": {
+  "READ": 1.094,
+  "MATH": 1.22
+ },
+ "lab_draws": 50,
+ "em_tol": 1e-08,
+ "em_maxit": 1000,
+ "trunc_q": 0.99,
+ "dc_ridge": 1e-06,
+ "start_utc": "2026-12-16 09:50:47",
+ "end_utc": "2026-12-16 11:45:50"
+}

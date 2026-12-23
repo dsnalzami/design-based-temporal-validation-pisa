@@ -1,0 +1,25 @@
+09:02:20 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev2_p2_server.py', 'version_tag': 'P2_S8_REV2_SERVER_V1', 'script_sha256': '9f19bc8df34ff29aa550f773230c40363206e122ea8494d200b0a49edfa74f21', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'round1_module_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'args': {'part': 'G', 'domain': 'READ', 'country': 'PHL'}, 'start_utc': '2026-12-23 09:02:20', 'role': 'post hoc, exploratory (D85)'}
+09:02:29 PHL r1 variant '': 205 prediction files verified against the registered manifest
+09:02:29 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_PHL.parquet (sha256 checked against unblinding record)
+09:02:30 D READ PV1 done (1 s)
+09:02:32 D READ PV2 done (1 s)
+09:02:33 D READ PV3 done (1 s)
+09:02:34 D READ PV4 done (1 s)
+09:02:35 D READ PV5 done (1 s)
+09:02:36 D READ PV6 done (1 s)
+09:02:37 D READ PV7 done (1 s)
+09:02:38 D READ PV8 done (1 s)
+09:02:39 D READ PV9 done (1 s)
+09:02:40 D READ PV10 done (1 s)
+09:02:40 D READ check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+09:03:04 D READ LE draw 50
+09:03:27 D READ LE draw 100
+09:03:50 D READ LE draw 150
+09:04:14 D READ LE draw 200
+09:04:14 RESULT G_PHL_READ:
+                role country domain                  quantity  est22   se22  est25   se25     est     se      df  var_le  share_le  ci90_lo  ci90_hi  ci95_lo  ci95_hi
+post_hoc_exploratory     PHL   READ dqwk_registered_mean_fold 0.6875 0.0165 0.6023 0.0122 -0.0852 0.0206 95.7484     0.0    0.0039  -0.1194  -0.0510  -0.1261  -0.0443
+post_hoc_exploratory     PHL   READ             dqwk_ensemble 0.6875 0.0165 0.6118 0.0127 -0.0757 0.0209 98.4925     0.0    0.0049  -0.1105  -0.0410  -0.1172  -0.0343
+post_hoc_exploratory     PHL   READ          dqwk_random_fold 0.6875 0.0165 0.6038 0.0126 -0.0837 0.0208 99.3656     0.0    0.0040  -0.1183  -0.0491  -0.1250  -0.0424
+post_hoc_exploratory     PHL   READ      dqwk_prev_reweighted 0.6875 0.0165 0.6182 0.0126 -0.0693 0.0208 83.1138     0.0    0.0001  -0.1039  -0.0346  -0.1107  -0.0279
+post_hoc_exploratory     PHL   READ          d_cindex_ordinal 0.8381 0.0065 0.8086 0.0055 -0.0295 0.0085 79.5809     0.0    0.0003  -0.0437  -0.0153  -0.0465  -0.0125

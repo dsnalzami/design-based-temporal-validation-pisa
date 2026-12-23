@@ -1,0 +1,4 @@
+domain,variant,runs,converged,pv_fullsample_all_folds_nonconverged
+READ,e_c5,4050,3275,0
+READ,e_cbin,4050,4050,0
+READ,e_cbcts,4050,2843,0

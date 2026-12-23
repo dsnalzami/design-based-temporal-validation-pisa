@@ -1,0 +1,7 @@
+15:30:34 2022 OOF pooled (Rubin + Fay BRR, 90% CI):
+domain            metric    est     se   ci_lo  ci_hi    fmi
+  READ               qwk 0.4904 0.0172  0.4616 0.5192 0.2009
+  READ prop_below_L2_err 0.0052 0.0090 -0.0098 0.0202 0.0068
+  MATH               qwk 0.4629 0.0183  0.4320 0.4937 0.2699
+  MATH prop_below_L2_err 0.0049 0.0079 -0.0081 0.0180 0.0043
+15:30:35 manifest /home/jovyan/0_azm/PISA/code/out/p2_s6_02_noSch/IDN/manifest_r1_sha256.csv: 640 files, 400 model files, 100 2025 prediction files; manifest sha256 8a6ae3e1849f24249ec7ff30859e1bd360b8eb8761dc06fbb4c863dae5a425c8

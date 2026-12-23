@@ -1,0 +1,25 @@
+09:02:20 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev2_p2_server.py', 'version_tag': 'P2_S8_REV2_SERVER_V1', 'script_sha256': '9f19bc8df34ff29aa550f773230c40363206e122ea8494d200b0a49edfa74f21', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'round1_module_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'args': {'part': 'G', 'domain': 'MATH', 'country': 'MYS'}, 'start_utc': '2026-12-23 09:02:20', 'role': 'post hoc, exploratory (D85)'}
+09:02:29 MYS r1 variant '': 205 prediction files verified against the registered manifest
+09:02:29 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_MYS.parquet (sha256 checked against unblinding record)
+09:02:31 D MATH PV1 done (2 s)
+09:02:33 D MATH PV2 done (2 s)
+09:02:34 D MATH PV3 done (2 s)
+09:02:36 D MATH PV4 done (2 s)
+09:02:38 D MATH PV5 done (2 s)
+09:02:39 D MATH PV6 done (1 s)
+09:02:40 D MATH PV7 done (1 s)
+09:02:41 D MATH PV8 done (1 s)
+09:02:42 D MATH PV9 done (1 s)
+09:02:43 D MATH PV10 done (1 s)
+09:02:43 D MATH check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+09:03:06 D MATH LE draw 50
+09:03:28 D MATH LE draw 100
+09:03:50 D MATH LE draw 150
+09:04:12 D MATH LE draw 200
+09:04:12 RESULT G_MYS_MATH:
+                role country domain                  quantity  est22   se22  est25   se25     est     se       df  var_le  share_le  ci90_lo  ci90_hi  ci95_lo  ci95_hi
+post_hoc_exploratory     MYS   MATH dqwk_registered_mean_fold 0.5826 0.0166 0.4964 0.0152 -0.0862 0.0226  98.3426     0.0    0.0014  -0.1236  -0.0488  -0.1309  -0.0414
+post_hoc_exploratory     MYS   MATH             dqwk_ensemble 0.5826 0.0166 0.5087 0.0155 -0.0739 0.0228 101.3805     0.0    0.0017  -0.1117  -0.0361  -0.1191  -0.0288
+post_hoc_exploratory     MYS   MATH          dqwk_random_fold 0.5826 0.0166 0.4974 0.0157 -0.0852 0.0229 100.0832     0.0    0.0009  -0.1232  -0.0472  -0.1306  -0.0398
+post_hoc_exploratory     MYS   MATH      dqwk_prev_reweighted 0.5826 0.0166 0.5042 0.0150 -0.0784 0.0224  88.1371     0.0    0.0001  -0.1156  -0.0412  -0.1229  -0.0339
+post_hoc_exploratory     MYS   MATH          d_cindex_ordinal 0.7911 0.0074 0.7511 0.0063 -0.0400 0.0097 125.8341     0.0    0.0002  -0.0560  -0.0239  -0.0592  -0.0208

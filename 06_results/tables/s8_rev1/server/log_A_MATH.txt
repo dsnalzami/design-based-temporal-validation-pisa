@@ -1,0 +1,26 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'A', 'domain': 'MATH'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:46 A MATH check: max |recomputed e_a - registered e_a| = 3.33e-16
+07:47:47 A MATH check: max |recomputed e_d (draw 1, PV1) - registered| = 0.00e+00
+07:48:50 A MATH LE PV1 done
+07:49:46 A MATH LE PV2 done
+07:50:44 A MATH LE PV3 done
+07:51:40 A MATH LE PV4 done
+07:52:37 A MATH LE PV5 done
+07:53:35 A MATH LE PV6 done
+07:54:32 A MATH LE PV7 done
+07:55:31 A MATH LE PV8 done
+07:56:29 A MATH LE PV9 done
+07:57:24 A MATH LE PV10 done
+07:57:24 RESULT A_MATH:
+domain             quantity      est      se        df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le  var_draws  sd_single_draw  rmse_single_draw  M_used
+  MATH                e_dir -0.00293 0.02347  51.61716 -0.04224  0.03638 -0.05003  0.04417 0.00000    0.00054         0.02316           0.02311      10
+  MATH               e_diff -0.00264 0.01315  53.38266 -0.02465  0.01936 -0.02901  0.02372 0.00000    0.00017         0.01286           0.01300      10
+  MATH                  e_d -0.00234 0.01385  52.96494 -0.02552  0.02085 -0.03011  0.02544 0.00000    0.00018         0.01358           0.01364      10
+  MATH              red_dir  0.00841 0.01746 116.68590 -0.02054  0.03736 -0.02617  0.04299 0.00003    0.00012         0.01117           0.01389      10
+  MATH             red_diff  0.01782 0.01369  90.88971 -0.00493  0.04056 -0.00937  0.04501 0.00002    0.00006         0.00790           0.01946      10
+  MATH                red_d  0.01706 0.01367  93.76170 -0.00564  0.03977 -0.01007  0.04420 0.00002    0.00006         0.00774           0.01870      10
+  MATH    d_better_than_dir  0.00866 0.01081  70.17663 -0.00937  0.02668 -0.01291  0.03022 0.00000    0.00010         0.00981           0.01301      10
+  MATH   d_better_than_diff -0.00075 0.00223  71.76060 -0.00447  0.00297 -0.00520  0.00370 0.00000    0.00000         0.00201           0.00213      10
+  MATH diff_better_than_dir  0.00941 0.01240  68.97353 -0.01127  0.03009 -0.01534  0.03415 0.00000    0.00013         0.01131           0.01463      10

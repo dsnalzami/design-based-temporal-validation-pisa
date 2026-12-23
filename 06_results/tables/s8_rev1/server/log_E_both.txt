@@ -1,0 +1,32 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'E', 'domain': 'READ'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:34 E groups: {'ses': ['SES_H', 'SES_H__miss'], 'gender': ['ST004D01T__1'], 'school': ['SC001Q01TA', 'EDULEAD', 'ENCOURPG', 'NEGSCLIM', 'STDTEST', 'TDTEST', 'ALLACTIV', 'DIGPREP', 'STAFFSHORT', 'EDUSHORT', 'SC003Q01TA', 'STDTEST__miss', 'TDTEST__miss', 'SC013Q01TA__2'], 'ict_digital': ['ICTRES', 'ST326Q01JA', 'ST326Q02JA', 'ST326Q03JA', 'ST326Q04JA', 'ST326Q05JA', 'ST326Q06JA', 'ICTRES__miss', 'ST326Q01JA__miss', 'ST326Q02JA__miss', 'ST326Q03JA__miss', 'ST326Q04JA__miss', 'ST326Q05JA__miss', 'ST326Q06JA__miss'], 'schooling': ['GRADE', 'REPEAT', 'SKIPPING', 'TARDYSD', 'ST226Q01JA', 'ST125Q01NA', 'REPEAT__miss', 'SKIPPING__miss', 'TARDYSD__miss', 'ST226Q01JA__miss', 'ST125Q01NA__miss'], 'wellbeing_support': ['BELONG', 'BULLIED', 'FEELSAFE', 'FAMSUP', 'BELONG__miss', 'BULLIED__miss', 'FEELSAFE__miss', 'FAMSUP__miss'], 'home_time_use': ['WORKPAY', 'EXERPRAC', 'ST022Q01TA', 'ST296Q03JA', 'ST296Q04JA', 'WORKPAY__miss', 'EXERPRAC__miss', 'ST022Q01TA__miss', 'ST296Q03JA__miss', 'ST296Q04JA__miss']}
+07:47:36 E group ses done (1 s), domain AUC 0.5753
+07:47:36 E group gender done (1 s), domain AUC 0.5046
+07:47:40 E group school done (3 s), domain AUC 0.6872
+07:47:42 E group ict_digital done (2 s), domain AUC 0.6205
+07:47:44 E group schooling done (1 s), domain AUC 0.5528
+07:47:45 E group wellbeing_support done (2 s), domain AUC 0.6385
+07:47:47 E group home_time_use done (2 s), domain AUC 0.5820
+07:48:03 E group all done (16 s), domain AUC 0.7840
+07:48:03 RESULT E_both:
+domain             group                        quantity      est      se       df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le  var_draws  M_used
+  READ               ses shift_implied_change_pred_share -0.02527 0.00399 76.29114 -0.03191 -0.01863 -0.03321 -0.01733     0.0        0.0      10
+  MATH               ses shift_implied_change_pred_share -0.01992 0.00335 76.39406 -0.02550 -0.01434 -0.02659 -0.01325     0.0        0.0      10
+  READ            gender shift_implied_change_pred_share -0.00071 0.00105 77.99061 -0.00246  0.00103 -0.00280  0.00137     0.0        0.0      10
+  MATH            gender shift_implied_change_pred_share -0.00029 0.00044 76.38704 -0.00101  0.00044 -0.00116  0.00058     0.0        0.0      10
+  READ            school shift_implied_change_pred_share -0.02569 0.01216 73.93018 -0.04594 -0.00544 -0.04991 -0.00147     0.0        0.0      10
+  MATH            school shift_implied_change_pred_share -0.02038 0.01013 70.66568 -0.03728 -0.00349 -0.04059 -0.00018     0.0        0.0      10
+  READ       ict_digital shift_implied_change_pred_share -0.02692 0.00585 70.70817 -0.03667 -0.01716 -0.03859 -0.01525     0.0        0.0      10
+  MATH       ict_digital shift_implied_change_pred_share -0.02214 0.00472 69.90784 -0.03001 -0.01428 -0.03156 -0.01273     0.0        0.0      10
+  READ         schooling shift_implied_change_pred_share -0.00943 0.00310 73.67813 -0.01460 -0.00426 -0.01561 -0.00325     0.0        0.0      10
+  MATH         schooling shift_implied_change_pred_share -0.00697 0.00224 74.37954 -0.01070 -0.00324 -0.01143 -0.00251     0.0        0.0      10
+  READ wellbeing_support shift_implied_change_pred_share  0.01317 0.00300 55.14423  0.00814  0.01820  0.00715  0.01919     0.0        0.0      10
+  MATH wellbeing_support shift_implied_change_pred_share  0.00705 0.00235 41.87627  0.00310  0.01101  0.00230  0.01180     0.0        0.0      10
+  READ     home_time_use shift_implied_change_pred_share -0.00585 0.00371 77.05598 -0.01202  0.00033 -0.01323  0.00154     0.0        0.0      10
+  MATH     home_time_use shift_implied_change_pred_share -0.00292 0.00270 75.37928 -0.00742  0.00157 -0.00830  0.00245     0.0        0.0      10
+  READ               all shift_implied_change_pred_share -0.04274 0.01376 67.35563 -0.06569 -0.01979 -0.07020 -0.01528     0.0        0.0      10
+  MATH               all shift_implied_change_pred_share -0.03541 0.01144 62.43368 -0.05451 -0.01632 -0.05827 -0.01255     0.0        0.0      10
+  READ   observed_change         pred25_minus_oof_pred22 -0.03422 0.01204 74.68517 -0.05428 -0.01416 -0.05821 -0.01023     0.0        0.0      10
+  MATH   observed_change         pred25_minus_oof_pred22 -0.03038 0.01065 55.57279 -0.04820 -0.01256 -0.05173 -0.00904     0.0        0.0      10

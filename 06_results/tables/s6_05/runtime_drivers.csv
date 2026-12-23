@@ -1,0 +1,5 @@
+driver,source,method,first_utc,last_utc,wall_hours
+"A: models r = 1 (main, noG, noSch, noGSch, MYS, THA, PHL, BRN)",logs_p2_s6_02/A_driver.log,first time stamp of the A_* job logs to last job-log write (file time),2026-12-13 14:09:24,2026-12-13 15:31:25.930775881,1.3672029930555556
+S: models IDN split r = 2..5,logs_p2_s6_02/S_status.txt,START line to last dated line (waiting time excluded),2026-12-13 21:10:33,2026-12-13 22:09:24.000000000,0.9808333333333333
+E: models IDN SES variants,logs_p2_s6_02/E_status.txt,START line to last dated line (waiting time excluded),2026-12-13 22:10:19,2026-12-13 22:39:32.000000000,0.48694444444444446
+"R: unblinding + 16 analysis runs (p2_s6_04, p2_s6_03 real)",out/p2_s6_03/real/R_status.txt,START line to last dated line (waiting time excluded),2026-12-16 08:04:08,2026-12-16 12:48:10.000000000,4.733888888888889

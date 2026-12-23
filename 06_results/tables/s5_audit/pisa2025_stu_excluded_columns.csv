@@ -1,0 +1,111 @@
+variable,label
+PV1SCIE,Plausible Value 1 in Science
+PV2SCIE,Plausible Value 2 in Science
+PV3SCIE,Plausible Value 3 in Science
+PV4SCIE,Plausible Value 4 in Science
+PV5SCIE,Plausible Value 5 in Science
+PV6SCIE,Plausible Value 6 in Science
+PV7SCIE,Plausible Value 7 in Science
+PV8SCIE,Plausible Value 8 in Science
+PV9SCIE,Plausible Value 9 in Science
+PV10SCIE,Plausible Value 10 in Science
+PV1MATH,Plausible Value 1 in Mathematics
+PV2MATH,Plausible Value 2 in Mathematics
+PV3MATH,Plausible Value 3 in Mathematics
+PV4MATH,Plausible Value 4 in Mathematics
+PV5MATH,Plausible Value 5 in Mathematics
+PV6MATH,Plausible Value 6 in Mathematics
+PV7MATH,Plausible Value 7 in Mathematics
+PV8MATH,Plausible Value 8 in Mathematics
+PV9MATH,Plausible Value 9 in Mathematics
+PV10MATH,Plausible Value 10 in Mathematics
+PV1READ,Plausible Value 1 in Reading
+PV2READ,Plausible Value 2 in Reading
+PV3READ,Plausible Value 3 in Reading
+PV4READ,Plausible Value 4 in Reading
+PV5READ,Plausible Value 5 in Reading
+PV6READ,Plausible Value 6 in Reading
+PV7READ,Plausible Value 7 in Reading
+PV8READ,Plausible Value 8 in Reading
+PV9READ,Plausible Value 9 in Reading
+PV10READ,Plausible Value 10 in Reading
+PV1CMPS,Plausible Value 1 in LDW Computational Problem Solving
+PV2CMPS,Plausible Value 2 in LDW Computational Problem Solving
+PV3CMPS,Plausible Value 3 in LDW Computational Problem Solving
+PV4CMPS,Plausible Value 4 in LDW Computational Problem Solving
+PV5CMPS,Plausible Value 5 in LDW Computational Problem Solving
+PV6CMPS,Plausible Value 6 in LDW Computational Problem Solving
+PV7CMPS,Plausible Value 7 in LDW Computational Problem Solving
+PV8CMPS,Plausible Value 8 in LDW Computational Problem Solving
+PV9CMPS,Plausible Value 9 in LDW Computational Problem Solving
+PV10CMPS,Plausible Value 10 in LDW Computational Problem Solving
+PV1CPPK,Plausible Value 1 in LDW Computational Practices Prior Knowledge
+PV2CPPK,Plausible Value 2 in LDW Computational Practices Prior Knowledge
+PV3CPPK,Plausible Value 3 in LDW Computational Practices Prior Knowledge
+PV4CPPK,Plausible Value 4 in LDW Computational Practices Prior Knowledge
+PV5CPPK,Plausible Value 5 in LDW Computational Practices Prior Knowledge
+PV6CPPK,Plausible Value 6 in LDW Computational Practices Prior Knowledge
+PV7CPPK,Plausible Value 7 in LDW Computational Practices Prior Knowledge
+PV8CPPK,Plausible Value 8 in LDW Computational Practices Prior Knowledge
+PV9CPPK,Plausible Value 9 in LDW Computational Practices Prior Knowledge
+PV10CPPK,Plausible Value 10 in LDW Computational Practices Prior Knowledge
+PV1SEPS,Plausible Value 1 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV2SEPS,Plausible Value 2 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV3SEPS,Plausible Value 3 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV4SEPS,Plausible Value 4 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV5SEPS,Plausible Value 5 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV6SEPS,Plausible Value 6 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV7SEPS,Plausible Value 7 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV8SEPS,Plausible Value 8 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV9SEPS,Plausible Value 9 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV10SEPS,Plausible Value 10 in Competency Subscale of Science - Explain Phenomena Scientifically
+PV1SEDE,Plausible Value 1 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV2SEDE,Plausible Value 2 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV3SEDE,Plausible Value 3 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV4SEDE,Plausible Value 4 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV5SEDE,Plausible Value 5 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV6SEDE,Plausible Value 6 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV7SEDE,Plausible Value 7 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV8SEDE,Plausible Value 8 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV9SEDE,Plausible Value 9 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV10SEDE,Plausible Value 10 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry 
+PV1SEID,Plausible Value 1 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV2SEID,Plausible Value 2 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV3SEID,Plausible Value 3 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV4SEID,Plausible Value 4 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV5SEID,Plausible Value 5 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV6SEID,Plausible Value 6 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV7SEID,Plausible Value 7 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV8SEID,Plausible Value 8 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV9SEID,Plausible Value 9 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV10SEID,Plausible Value 10 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making
+PV1SENV,Plausible Value 1 in Environmental Science
+PV2SENV,Plausible Value 2 in Environmental Science
+PV3SENV,Plausible Value 3 in Environmental Science
+PV4SENV,Plausible Value 4 in Environmental Science
+PV5SENV,Plausible Value 5 in Environmental Science
+PV6SENV,Plausible Value 6 in Environmental Science
+PV7SENV,Plausible Value 7 in Environmental Science
+PV8SENV,Plausible Value 8 in Environmental Science
+PV9SENV,Plausible Value 9 in Environmental Science
+PV10SENV,Plausible Value 10 in Environmental Science
+PV1CMOD,Plausible Value 1 in LDW Subscale - Modelling 
+PV2CMOD,Plausible Value 2 in LDW Subscale - Modelling 
+PV3CMOD,Plausible Value 3 in LDW Subscale - Modelling 
+PV4CMOD,Plausible Value 4 in LDW Subscale - Modelling 
+PV5CMOD,Plausible Value 5 in LDW Subscale - Modelling 
+PV6CMOD,Plausible Value 6 in LDW Subscale - Modelling 
+PV7CMOD,Plausible Value 7 in LDW Subscale - Modelling 
+PV8CMOD,Plausible Value 8 in LDW Subscale - Modelling 
+PV9CMOD,Plausible Value 9 in LDW Subscale - Modelling 
+PV10CMOD,Plausible Value 10 in LDW Subscale - Modelling 
+PV1CPRO,Plausible Value 1 in LDW Subscale - Programming 
+PV2CPRO,Plausible Value 2 in LDW Subscale - Programming 
+PV3CPRO,Plausible Value 3 in LDW Subscale - Programming 
+PV4CPRO,Plausible Value 4 in LDW Subscale - Programming 
+PV5CPRO,Plausible Value 5 in LDW Subscale - Programming 
+PV6CPRO,Plausible Value 6 in LDW Subscale - Programming 
+PV7CPRO,Plausible Value 7 in LDW Subscale - Programming 
+PV8CPRO,Plausible Value 8 in LDW Subscale - Programming 
+PV9CPRO,Plausible Value 9 in LDW Subscale - Programming 
+PV10CPRO,Plausible Value 10 in LDW Subscale - Programming 

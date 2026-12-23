@@ -1,0 +1,2 @@
+auc_domain_full,r_cap_full,r_max_untrunc_full,share_truncated_w_full,neff_22_w,neff_22_w_times_r,iterations_full,n_fits,n_not_converged,label_share_min,label_share_max,label_share_mean
+0.9561419656058752,19.670155584515836,227.31919216949152,0.00991883516932949,6794.612357362558,561.155740132614,8,81,0,0.2841922695738355,0.31008424182358774,0.29736124876114967

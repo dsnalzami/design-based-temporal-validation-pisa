@@ -1,0 +1,30 @@
+{
+ "READ": {
+  "config": {
+   "num_leaves": 15,
+   "min_child_samples": 100,
+   "feature_fraction": 0.5,
+   "config": 6
+  },
+  "rounds": [
+   159,
+   246,
+   204,
+   163
+  ]
+ },
+ "MATH": {
+  "config": {
+   "num_leaves": 7,
+   "min_child_samples": 100,
+   "feature_fraction": 0.5,
+   "config": 2
+  },
+  "rounds": [
+   393,
+   597,
+   323,
+   170
+  ]
+ }
+}

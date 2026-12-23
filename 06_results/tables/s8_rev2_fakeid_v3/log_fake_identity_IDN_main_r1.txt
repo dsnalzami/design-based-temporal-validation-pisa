@@ -1,0 +1,65 @@
+09:16:22 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 'p2_s6_03_rq1_rq2.py', 'version_tag': 'P2_S6_03_V3', 'script_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'mode': 'fake_identity', 'country': 'IDN', 'tag': '', 'repeat': 1, 'cut_shift_le': 0.0, 'in01': '/home/jovyan/0_azm/PISA/code/out/p2_s6_01'}, 'le_seed': 20261213, 'le_draws': 200, 'link_error': {'READ': 1.094, 'MATH': 1.22}, 'lab_draws': 50, 'em_tol': 1e-08, 'em_maxit': 1000, 'trunc_q': 0.99, 'dc_ridge': 1e-06, 'start_utc': '2026-12-23 09:16:22'}
+09:16:22 IDN r1 variant '': 205 prediction files verified against the registered manifest
+09:16:23 domain classifier: AUC 0.5000, r cap 1.000, max r 1.000, truncated share 0.0000, n_eff 2022 6319 -> 6319; non-converged fits 0 of 81
+09:33:44 READ done (1042 s)
+09:50:51 MATH done (2069 s)
+09:50:51 RQ1 (IDN_main_r1):
+domain  qwk22  qwk25  est     se      df  share_le  ci90_lo  ci90_hi  p_tost  ci_holm_lo  ci_holm_hi   decision
+  READ 0.4736 0.4736  0.0 0.0266 98.2288    0.0003  -0.0442   0.0442  0.0017     -0.0528      0.0528 equivalent
+  MATH 0.4290 0.4290 -0.0 0.0278 89.3180    0.0003  -0.0462   0.0462  0.0025     -0.0462      0.0462 equivalent
+09:50:51 RQ2 (IDN_main_r1):
+domain quantity      est      se           df  ci95_lo  ci95_hi  var_le  var_draws
+  READ      e_a  0.01067 0.01039 1.059828e+02 -0.00993  0.03127 0.00002    0.00000
+  READ      e_b  0.00000 0.00438 2.921172e+47 -0.00858  0.00858 0.00002    0.00000
+  READ      e_c  0.01067 0.01039 1.059828e+02 -0.00993  0.03127 0.00002    0.00000
+  READ  e_c_alt  0.02355 0.06806 5.510773e+01 -0.11284  0.15995 0.00002    0.00000
+  READ     e_or  0.00000 0.00000 7.429086e+01 -0.00000  0.00000 0.00000    0.00000
+  READ    red_b  0.01067 0.01084 1.271520e+02 -0.01079  0.03213 0.00003    0.00000
+  READ    red_c -0.00000 0.00000 2.961528e+01 -0.00000  0.00000 0.00000    0.00000
+  READ    ece_a  0.01435 0.00852 5.351861e+01 -0.00273  0.03143 0.00000    0.00000
+  READ    ece_b  0.01019 0.00679 4.539880e+01 -0.00347  0.02386 0.00000    0.00000
+  READ    ece_c  0.01435 0.00851 5.343888e+01 -0.00271  0.03141 0.00000    0.00000
+  READ   ece_or  0.01019 0.00679 4.539880e+01 -0.00347  0.02386 0.00000    0.00000
+  READ  slope_a  0.97027 0.04569 6.950104e+01  0.87913  1.06141 0.00000    0.00000
+  READ  slope_b  1.00000 0.00000 7.194153e+01  1.00000  1.00000 0.00000    0.00000
+  READ  slope_c  0.97027 0.04569 6.950103e+01  0.87913  1.06141 0.00000    0.00000
+  READ slope_or  1.00000 0.00000 5.752300e+01  1.00000  1.00000 0.00000    0.00000
+  READ      e_d -0.00004 0.01928 5.242585e+01 -0.03872  0.03863 0.00000    0.00036
+  READ    red_d -0.00562 0.01452 1.365540e+02 -0.03433  0.02308 0.00002    0.00010
+  MATH      e_a  0.01581 0.00971 1.210489e+02 -0.00342  0.03504 0.00002    0.00000
+  MATH      e_b -0.00000 0.00458 5.681092e+47 -0.00898  0.00898 0.00002    0.00000
+  MATH      e_c  0.01581 0.00971 1.210489e+02 -0.00342  0.03504 0.00002    0.00000
+  MATH  e_c_alt  0.07369 0.05554 4.814316e+01 -0.03797  0.18535 0.00002    0.00000
+  MATH     e_or -0.00000 0.00000 7.552318e+01 -0.00000  0.00000 0.00000    0.00000
+  MATH    red_b  0.01581 0.01047 1.632947e+02 -0.00486  0.03648 0.00004    0.00000
+  MATH    red_c -0.00000 0.00000 3.399289e+01 -0.00000  0.00000 0.00000    0.00000
+  MATH    ece_a  0.01808 0.00792 6.701840e+01  0.00227  0.03388 0.00000    0.00000
+  MATH    ece_b  0.00917 0.00617 5.868532e+01 -0.00317  0.02151 0.00000    0.00000
+  MATH    ece_c  0.01808 0.00793 6.704231e+01  0.00226  0.03389 0.00000    0.00000
+  MATH   ece_or  0.00917 0.00617 5.868532e+01 -0.00317  0.02151 0.00000    0.00000
+  MATH  slope_a  0.98275 0.05686 4.591351e+01  0.86828  1.09722 0.00000    0.00000
+  MATH  slope_b  1.00000 0.00000 7.317132e+01  1.00000  1.00000 0.00000    0.00000
+  MATH  slope_c  0.98275 0.05686 4.591350e+01  0.86828  1.09722 0.00000    0.00000
+  MATH slope_or  1.00000 0.00000 5.959264e+01  1.00000  1.00000 0.00000    0.00000
+  MATH      e_d  0.00117 0.01972 5.127998e+01 -0.03841  0.04075 0.00000    0.00038
+  MATH    red_d -0.00034 0.01518 1.255114e+02 -0.03037  0.02970 0.00002    0.00012
+09:50:51 H2 (IDN_main_r1):
+domain     est      se        df  p_tost  ci_holm_lo  ci_holm_hi     decision  floor_rule_no_error_to_reduce
+  READ 0.01067 0.01039 105.98278 0.03278    -0.00993     0.03127 inconclusive                           True
+  MATH 0.01581 0.00971 121.04890 0.07328    -0.00029     0.03191 inconclusive                          False
+09:50:51 fake_identity checks:
+domain                            check        value    tolerance  pass
+  READ                   delta_qwk_is_0 0.000000e+00 1.000000e-12  True
+  READ                   T25_equals_T22 1.084202e-19 1.000000e-15  True
+  READ        e_a_equals_OOF_error_2022 1.118897e-15 1.000000e-12  True
+  READ          e_b_is_0_all_replicates 1.465494e-14 1.000000e-06  True
+  READ    e_c_equals_e_a_all_replicates 4.899917e-10 1.000000e-09  True
+  READ     oracle_e_is_0_all_replicates 1.465494e-14 1.000000e-06  True
+  READ oracle_slope_is_1_all_replicates 6.661338e-16 1.000000e-06  True
+  MATH                   delta_qwk_is_0 1.110223e-16 1.000000e-12  True
+  MATH                   T25_equals_T22 2.710505e-19 1.000000e-15  True
+  MATH        e_a_equals_OOF_error_2022 1.609823e-15 1.000000e-12  True
+  MATH          e_b_is_0_all_replicates 2.020606e-14 1.000000e-06  True
+  MATH    e_c_equals_e_a_all_replicates 4.591433e-10 1.000000e-09  True
+  MATH     oracle_e_is_0_all_replicates 2.042810e-14 1.000000e-06  True
+  MATH oracle_slope_is_1_all_replicates 6.661338e-16 1.000000e-06  True

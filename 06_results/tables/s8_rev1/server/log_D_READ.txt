@@ -1,0 +1,25 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'D', 'domain': 'READ'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:37 D READ PV1 done (3 s)
+07:47:39 D READ PV2 done (3 s)
+07:47:43 D READ PV3 done (3 s)
+07:47:45 D READ PV4 done (3 s)
+07:47:48 D READ PV5 done (3 s)
+07:47:50 D READ PV6 done (3 s)
+07:47:53 D READ PV7 done (3 s)
+07:47:56 D READ PV8 done (3 s)
+07:47:59 D READ PV9 done (3 s)
+07:48:02 D READ PV10 done (3 s)
+07:48:02 D READ check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+07:48:40 D READ LE draw 50
+07:49:18 D READ LE draw 100
+07:49:56 D READ LE draw 150
+07:50:34 D READ LE draw 200
+07:50:34 RESULT D_READ:
+domain                  quantity      est      se        df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le
+  READ dqwk_registered_mean_fold -0.01277 0.02669 102.66136 -0.05707  0.03153 -0.06570  0.04016     0.0
+  READ             dqwk_ensemble  0.00177 0.02812  85.20295 -0.04500  0.04853 -0.05414  0.05768     0.0
+  READ          dqwk_random_fold -0.01235 0.02763  91.00911 -0.05827  0.03356 -0.06724  0.04253     0.0
+  READ      dqwk_prev_reweighted  0.00235 0.02574 101.36939 -0.04038  0.04509 -0.04872  0.05342     0.0
+  READ          d_cindex_ordinal -0.00380 0.01174 112.57732 -0.02327  0.01567 -0.02706  0.01946     0.0

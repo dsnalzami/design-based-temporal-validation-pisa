@@ -1,0 +1,14 @@
+part,lightgbm,numpy,pandas,pyreadstat,python,scipy,script,script_sha256,version_tag
+p2_s6_01,,1.26.4,2.2.2,,3.11.9,,p2_s6_01_features_folds.py,,P2_S6_01_V1
+p2_s6_01_ses,,1.26.4,2.2.2,,3.11.9,,p2_s6_01b_ses_variants.py,ad26c01989ae5fe1f91a88602b13ad1a8848a1ca7029156d008141aee8a2ad58,P2_S6_01B_V1
+p2_s6_02,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02_m1_crossfit.py,,P2_S6_02_V1
+p2_s6_02_escs,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02b_m1_crossfit_ses.py,,P2_S6_02B_V1
+p2_s6_02_noG,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02_m1_crossfit.py,,P2_S6_02_V1
+p2_s6_02_noGSch,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02_m1_crossfit.py,,P2_S6_02_V1
+p2_s6_02_noSch,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02_m1_crossfit.py,,P2_S6_02_V1
+p2_s6_02_sesHisced,4.7.0,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_02b_m1_crossfit_ses.py,,P2_S6_02B_V1
+p2_s6_03_fake_identity,,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_03_rq1_rq2.py,0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e,P2_S6_03_V1
+p2_s6_03_fake_insample,,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_03_rq1_rq2.py,7bc6ce7e82feace41fa5ab1b1ae7e8e80e84baaeaa8b6e37b10daba5bd07e15e,P2_S6_03_V2
+p2_s6_03_real,,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_03_rq1_rq2.py,02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e,P2_S6_03_V3
+p2_s6_03_shift_test,,1.26.4,2.2.2,,3.11.9,1.13.1,p2_s6_03_rq1_rq2.py,0de4ce6ed3d36a50437eb0c1860f88d78bda3460f97bd80649e553d0aa23bb1e,P2_S6_03_V1
+p2_s6_04_pv25,,,2.2.2,1.3.8,3.11.9,,p2_s6_04_extract_pv25.py,22dadaa6da29d5b9e17e7f1fc8355a658e504a80a2171e75ee7590cf6e5b5723,P2_S6_04_V1

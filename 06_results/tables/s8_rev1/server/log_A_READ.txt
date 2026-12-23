@@ -1,0 +1,26 @@
+07:47:31 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev1_p2_server.py', 'version_tag': 'P2_S8_REV1_SERVER_V1', 'script_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'args': {'part': 'A', 'domain': 'READ'}, 'thetas_sha256': 'ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4', 'start_utc': '2026-12-23 07:47:31', 'role': 'post hoc, exploratory (D84)'}
+07:47:34 IDN r1 variant '': 205 prediction files verified against the registered manifest
+07:47:34 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_IDN.parquet (sha256 checked against unblinding record)
+07:47:46 A READ check: max |recomputed e_a - registered e_a| = 2.22e-16
+07:47:47 A READ check: max |recomputed e_d (draw 1, PV1) - registered| = 0.00e+00
+07:48:48 A READ LE PV1 done
+07:49:40 A READ LE PV2 done
+07:50:34 A READ LE PV3 done
+07:51:30 A READ LE PV4 done
+07:52:23 A READ LE PV5 done
+07:53:20 A READ LE PV6 done
+07:54:15 A READ LE PV7 done
+07:55:11 A READ LE PV8 done
+07:56:07 A READ LE PV9 done
+07:57:03 A READ LE PV10 done
+07:57:03 RESULT A_READ:
+domain             quantity      est      se       df  ci90_lo  ci90_hi  ci95_lo  ci95_hi  var_le  var_draws  sd_single_draw  rmse_single_draw  M_used
+  READ                e_dir -0.00433 0.02586 52.69115 -0.04762  0.03897 -0.05620  0.04755 0.00000    0.00064         0.02539           0.02550      10
+  READ               e_diff -0.00370 0.01466 54.99057 -0.02824  0.02083 -0.03309  0.02568 0.00000    0.00020         0.01424           0.01457      10
+  READ                  e_d -0.00364 0.01463 55.06589 -0.02811  0.02083 -0.03295  0.02567 0.00000    0.00020         0.01419           0.01452      10
+  READ              red_dir -0.01499 0.01821 81.05966 -0.04529  0.01531 -0.05122  0.02124 0.00001    0.00016         0.01262           0.01952      10
+  READ             red_diff -0.00545 0.01391 51.45524 -0.02875  0.01784 -0.03337  0.02246 0.00002    0.00006         0.00777           0.00943      10
+  READ                red_d -0.00543 0.01393 51.28464 -0.02877  0.01790 -0.03340  0.02253 0.00002    0.00006         0.00770           0.00936      10
+  READ    d_better_than_dir  0.00956 0.01415 64.22944 -0.01407  0.03318 -0.01872  0.03783 0.00000    0.00017         0.01318           0.01617      10
+  READ   d_better_than_diff  0.00002 0.00148 68.83555 -0.00245  0.00250 -0.00294  0.00298 0.00000    0.00000         0.00135           0.00134      10
+  READ diff_better_than_dir  0.00954 0.01471 64.25857 -0.01501  0.03408 -0.01985  0.03892 0.00000    0.00019         0.01369           0.01657      10

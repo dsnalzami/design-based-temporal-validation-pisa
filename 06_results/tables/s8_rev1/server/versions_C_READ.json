@@ -1,0 +1,18 @@
+{
+ "python": "3.11.9",
+ "numpy": "1.26.4",
+ "pandas": "2.2.2",
+ "scipy": "1.13.1",
+ "script": "s8_rev1_p2_server.py",
+ "version_tag": "P2_S8_REV1_SERVER_V1",
+ "script_sha256": "b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb",
+ "registered_module_sha256": "02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e",
+ "args": {
+  "part": "C",
+  "domain": "READ"
+ },
+ "thetas_sha256": "ca57ab170b948b28584ffb041c98d71d092e838316a3d0656ba923be0492ffc4",
+ "start_utc": "2026-12-23 07:47:31",
+ "role": "post hoc, exploratory (D84)",
+ "end_utc": "2026-12-23 08:18:12"
+}

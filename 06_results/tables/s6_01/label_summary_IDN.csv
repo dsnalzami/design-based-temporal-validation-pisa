@@ -1,0 +1,3 @@
+country,domain,risk_pct_w_2022,derived_equals_S5
+IDN,READ,74.53634486130085,True
+IDN,MATH,81.65312347822093,True

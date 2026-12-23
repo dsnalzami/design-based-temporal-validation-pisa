@@ -1,0 +1,25 @@
+09:02:20 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev2_p2_server.py', 'version_tag': 'P2_S8_REV2_SERVER_V1', 'script_sha256': '9f19bc8df34ff29aa550f773230c40363206e122ea8494d200b0a49edfa74f21', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'round1_module_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'args': {'part': 'G', 'domain': 'MATH', 'country': 'THA'}, 'start_utc': '2026-12-23 09:02:20', 'role': 'post hoc, exploratory (D85)'}
+09:02:29 THA r1 variant '': 205 prediction files verified against the registered manifest
+09:02:29 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_THA.parquet (sha256 checked against unblinding record)
+09:02:31 D MATH PV1 done (1 s)
+09:02:32 D MATH PV2 done (1 s)
+09:02:33 D MATH PV3 done (1 s)
+09:02:34 D MATH PV4 done (1 s)
+09:02:36 D MATH PV5 done (1 s)
+09:02:37 D MATH PV6 done (1 s)
+09:02:38 D MATH PV7 done (1 s)
+09:02:39 D MATH PV8 done (1 s)
+09:02:41 D MATH PV9 done (1 s)
+09:02:42 D MATH PV10 done (1 s)
+09:02:42 D MATH check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+09:03:06 D MATH LE draw 50
+09:03:29 D MATH LE draw 100
+09:03:53 D MATH LE draw 150
+09:04:16 D MATH LE draw 200
+09:04:16 RESULT G_THA_MATH:
+                role country domain                  quantity  est22   se22  est25   se25     est     se       df  var_le  share_le  ci90_lo  ci90_hi  ci95_lo  ci95_hi
+post_hoc_exploratory     THA   MATH dqwk_registered_mean_fold 0.4996 0.0231 0.3720 0.0215 -0.1276 0.0316 143.7666     0.0    0.0002  -0.1799  -0.0753  -0.1901  -0.0652
+post_hoc_exploratory     THA   MATH             dqwk_ensemble 0.4996 0.0231 0.3848 0.0222 -0.1148 0.0321 143.7699     0.0    0.0002  -0.1680  -0.0617  -0.1783  -0.0514
+post_hoc_exploratory     THA   MATH          dqwk_random_fold 0.4996 0.0231 0.3715 0.0228 -0.1281 0.0325 136.3464     0.0    0.0001  -0.1819  -0.0744  -0.1923  -0.0639
+post_hoc_exploratory     THA   MATH      dqwk_prev_reweighted 0.4996 0.0231 0.3591 0.0191 -0.1405 0.0300 136.6521     0.0    0.0004  -0.1903  -0.0908  -0.1999  -0.0812
+post_hoc_exploratory     THA   MATH          d_cindex_ordinal 0.7496 0.0099 0.6853 0.0099 -0.0642 0.0140 121.7885     0.0    0.0000  -0.0874  -0.0411  -0.0919  -0.0366

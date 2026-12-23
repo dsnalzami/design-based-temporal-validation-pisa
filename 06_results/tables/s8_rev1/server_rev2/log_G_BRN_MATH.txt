@@ -1,0 +1,25 @@
+09:02:20 versions {'python': '3.11.9', 'numpy': '1.26.4', 'pandas': '2.2.2', 'scipy': '1.13.1', 'script': 's8_rev2_p2_server.py', 'version_tag': 'P2_S8_REV2_SERVER_V1', 'script_sha256': '9f19bc8df34ff29aa550f773230c40363206e122ea8494d200b0a49edfa74f21', 'registered_module_sha256': '02c0efe46d024aa9c611cf30df2848c6c7b049e638c15aca6ece78b821760f0e', 'round1_module_sha256': 'b976dfeb3d60c6eb3f71626bc3b92b2d051e3e35e0f82fa2fd9c72f13e1ac0fb', 'args': {'part': 'G', 'domain': 'MATH', 'country': 'BRN'}, 'start_utc': '2026-12-23 09:02:20', 'role': 'post hoc, exploratory (D85)'}
+09:02:29 BRN r1 variant '': 205 prediction files verified against the registered manifest
+09:02:29 real mode: PV 2025 read from /home/jovyan/0_azm/PISA/code/out/p2_s6_04_pv25/pisa2025_pv_BRN.parquet (sha256 checked against unblinding record)
+09:02:30 D MATH PV1 done (1 s)
+09:02:31 D MATH PV2 done (1 s)
+09:02:32 D MATH PV3 done (1 s)
+09:02:33 D MATH PV4 done (1 s)
+09:02:34 D MATH PV5 done (1 s)
+09:02:36 D MATH PV6 done (1 s)
+09:02:37 D MATH PV7 done (1 s)
+09:02:38 D MATH PV8 done (1 s)
+09:02:40 D MATH PV9 done (1 s)
+09:02:41 D MATH PV10 done (1 s)
+09:02:41 D MATH check: max |QWK22 - registered| 0.00e+00, |QWK25 - registered| 0.00e+00
+09:02:59 D MATH LE draw 50
+09:03:16 D MATH LE draw 100
+09:03:33 D MATH LE draw 150
+09:03:51 D MATH LE draw 200
+09:03:51 RESULT G_BRN_MATH:
+                role country domain                  quantity  est22   se22  est25   se25     est     se      df  var_le  share_le  ci90_lo  ci90_hi  ci95_lo  ci95_hi
+post_hoc_exploratory     BRN   MATH dqwk_registered_mean_fold 0.6149 0.0094 0.5494 0.0106 -0.0655 0.0141 37.6776     0.0    0.0030  -0.0894  -0.0417  -0.0942  -0.0369
+post_hoc_exploratory     BRN   MATH             dqwk_ensemble 0.6149 0.0094 0.5636 0.0112 -0.0514 0.0146 43.7497     0.0    0.0032  -0.0759  -0.0269  -0.0808  -0.0220
+post_hoc_exploratory     BRN   MATH          dqwk_random_fold 0.6149 0.0094 0.5476 0.0125 -0.0674 0.0156 33.7648     0.0    0.0014  -0.0938  -0.0410  -0.0991  -0.0357
+post_hoc_exploratory     BRN   MATH      dqwk_prev_reweighted 0.6149 0.0094 0.5481 0.0118 -0.0668 0.0150 31.2293     0.0    0.0030  -0.0923  -0.0413  -0.0975  -0.0361
+post_hoc_exploratory     BRN   MATH          d_cindex_ordinal 0.8049 0.0042 0.7712 0.0042 -0.0336 0.0060 59.1486     0.0    0.0007  -0.0436  -0.0236  -0.0456  -0.0217

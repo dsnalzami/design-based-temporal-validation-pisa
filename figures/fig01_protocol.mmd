@@ -1,0 +1,29 @@
+%%{init: {"theme": "neutral", "themeVariables": {"fontSize": "22px", "fontFamily": "Arial"}, "flowchart": {"nodeSpacing": 25, "rankSpacing": 40, "padding": 8}}}%%
+flowchart LR
+  subgraph S1["1. Source cycle: PISA 2022"]
+    direction TB
+    A["Indonesia 2022<br/>13,439 students, 410 schools<br/>final + 80 Fay BRR weights"]
+    B["36 harmonised features<br/>SES composite locked on 2022<br/>labels from each of 10 PVs"]
+    C["Cumulative LightGBM<br/>5 school-grouped folds<br/>out-of-fold predictions"]
+  end
+  subgraph S2["2. Before 2025 labels"]
+    direction TB
+    D["Folds, primary and replication<br/>models hashed (SHA-256)"]
+    F["Preregistration<br/>margins, tests, sensitivity runs"]
+    E["After submission: sensitivity models,<br/>checks with known answers,<br/>artificial shift test in 2022"]
+  end
+  subgraph S3["3. Target cycle: PISA 2025"]
+    direction TB
+    G["Indonesia 2025<br/>14,168 students, 419 schools<br/>2025 PVs opened after registration"]
+    H["Five fold models applied<br/>to the full 2025 sample"]
+  end
+  subgraph S4["4. Design-based contrast"]
+    direction TB
+    I["Rubin per cycle + Fay BRR<br/>link error as threshold shift"]
+    J["RQ1: delta QWK, TOST +/- 0.08<br/>RQ2: error of share below Level 2<br/>TOST +/- 3 pp; adjustments (a)-(d)"]
+  end
+  A --> B --> C
+  D --> F --> E
+  G --> H
+  I --> J
+  S1 --> S2 --> S3 --> S4
